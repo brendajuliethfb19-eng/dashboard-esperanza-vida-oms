@@ -25,10 +25,3 @@ El propósito de esta aplicación es comunicar de forma clara, visual e interact
 3. Instala las dependencias necesarias ejecutando:
    ```bash
    pip install -r requirements.txt
-
-## Instalación y ejecución local
-1. Clona o descarga este repositorio en tu equipo.
-2. Abre una terminal dentro de la carpeta del proyecto.
-3. Instala las dependencias necesarias ejecutando:
-   ```bash
-   pip install -r requirements.txt
