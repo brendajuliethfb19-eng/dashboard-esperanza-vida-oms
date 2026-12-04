@@ -25,3 +25,9 @@ El propósito de esta aplicación es comunicar de forma clara, visual e interact
 3. Instala las dependencias necesarias ejecutando:
    ```bash
    pip install -r requirements.txt
+
+ ## Información del autor y curso
+* **Estudiante:** Brenda Julieth Franco Báez
+* **Curso:** Programación para el análisis de datos (Código: 203238834) — Grupo 4
+* **Universidad:** Universidad Nacional Abierta y a Distancia (UNAD)
+* **Fecha:** 3 de diciembre de 2026
